@@ -1,0 +1,19 @@
+pip install uv
+uv --help
+uv init -> creates skeleton for the project
+uv add langchain //adds langchain to the system , creates a virtual env for proj
+after that go to main.py and click the play button on top right
+
+come back to powershell
+uv add langchain-openai
+
+uv add python-dotenv black isort
+to load many api keys easily
+
+create a gitignore.
+download contents from python gitignore git hub file
+
+create .env
+load api keys
+
+use( black . )for formatting the code 
